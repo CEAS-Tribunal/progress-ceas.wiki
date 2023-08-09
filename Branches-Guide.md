@@ -1,4 +1,5 @@
-**When you're working on the project, always create a new branch!** You can delete this branch when you're done implementing the feature/it has been merged into og-main.
+**When you're working on the project, always create a new branch!**
+You can delete this branch when you're done implementing the feature/it has been merged into og-main.
 
 main -> production branch
 
