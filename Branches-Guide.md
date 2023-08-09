@@ -1,5 +1,3 @@
-Branches Guide
-
 main -> production branch
 main-backup - production branch backup
 
